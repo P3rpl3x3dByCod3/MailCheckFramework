@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=mailprobe
+Comment=IMAP, POP3 and SMTP client for lab machines
+Exec=mailprobe
+Icon=mailprobe
+Terminal=false
+Categories=Network;Email;
+StartupWMClass=mailprobe
